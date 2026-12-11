@@ -4937,7 +4937,10 @@ const store = {
   allProducts() {
     let list = this.usingSample() ? sampleProducts() : this.prods.map(normProduct);
     if (this.livePrices) list = list.map((p) => this.applyLive(p));
-    return list.sort((a, b) => a.order - b.order || a.name.localeCompare(b.name));
+    // grouped by category in the category order (Powders, Mushrooms, Instant Mixes), then by each product's own order
+    const co = {}; this.allCategories().forEach((c, i) => { co[c.id] = i; });
+    const ci = (p) => (co[p.cat] == null ? 999 : co[p.cat]);
+    return list.sort((a, b) => ci(a) - ci(b) || a.order - b.order || a.name.localeCompare(b.name));
   },
   applyLive(p) {
     const lp = this.livePrices[liveId(p.id)];
