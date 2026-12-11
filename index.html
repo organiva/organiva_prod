@@ -2653,6 +2653,32 @@ html.menu-lock, html.menu-lock body { overflow: hidden; }
 .kn-dots i { width: 7px; height: 7px; border-radius: 4px; background: #CFC7B0; transition: width .25s, background .25s; }
 .kn-dots i.on { width: 22px; background: #173D2C; }
 .ft-fssai { color: #C9CDBC; letter-spacing: .02em; }
+.ft-ph { color: inherit; text-decoration: none; } .ft-ph:hover strong { text-decoration: underline; }
+.ft-soc { display: flex; gap: 10px; margin: 14px 0 8px; }
+.ft-soc a { width: 44px; height: 44px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; background: rgba(250,249,244,.1); color: #FAF9F4; transition: background .2s; }
+.ft-soc a:hover { background: #B98A56; }
+.ft-soc svg { width: 20px; height: 20px; }
+.ft-ig { color: #E8E2CF; font-weight: 600; text-decoration: none; } .ft-ig:hover { text-decoration: underline; }
+.ct-list { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 12px; }
+.ct-list li { display: flex; gap: 14px; align-items: center; }
+.ct-ic { width: 46px; height: 46px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; background: #E7EFE1; color: #2F6B47; flex: 0 0 auto; }
+.ct-ic svg { width: 21px; height: 21px; }
+.ct-list small { display: block; font-size: 12.5px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #557A46; }
+.ct-list a { font-size: 18px; font-weight: 700; color: #173D2C; text-decoration: none; } .ct-list a:hover { text-decoration: underline; }
+/* added-to-cart toast */
+.atc { position: fixed; z-index: 90; left: 50%; bottom: 22px; transform: translateX(-50%); width: min(560px, calc(100vw - 24px)); display: flex; align-items: center; gap: 14px; padding: 12px 12px 12px 16px; border-radius: 18px; background: #173D2C; color: #FAF9F4; box-shadow: 0 18px 40px -12px rgba(23,61,44,.55); animation: atcIn .28s ease-out; font-family: 'DM Sans', system-ui, sans-serif; }
+@keyframes atcIn { from { opacity: 0; transform: translate(-50%, 14px); } to { opacity: 1; transform: translate(-50%, 0); } }
+.atc-ok { width: 34px; height: 34px; border-radius: 50%; background: #8DB580; color: #173D2C; display: inline-flex; align-items: center; justify-content: center; flex: 0 0 auto; }
+.atc-ok svg { width: 18px; height: 18px; }
+.atc-t { flex: 1 1 auto; min-width: 0; font-size: 14.5px; line-height: 1.35; }
+.atc-t strong { display: block; font-size: 15.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.atc-t span { color: #C9D8C0; }
+.atc-go { flex: 0 0 auto; min-height: 44px; padding: 0 16px; border-radius: 999px; background: #E9C99B; color: #173D2C; font-weight: 700; font-size: 14.5px; text-decoration: none; display: inline-flex; align-items: center; white-space: nowrap; }
+.atc-go:hover { background: #F2D8B0; }
+.atc-x { flex: 0 0 auto; width: 40px; height: 40px; border: 0; border-radius: 50%; background: transparent; color: #C9D8C0; font-size: 22px; line-height: 1; cursor: pointer; }
+.atc-x:hover { background: rgba(250,249,244,.1); color: #fff; }
+@media (max-width: 560px) { .atc { bottom: 12px; gap: 10px; } .atc-ok { display: none; } .atc-go { padding: 0 13px; } }
+@media (prefers-reduced-motion: reduce) { .atc { animation: none; } }
 @media (max-width: 900px) {
   .kn-two, .kn-rev { grid-template-columns: 1fr; }
   .kn-vis { width: min(260px, 70%); margin: 0 auto; }
@@ -3320,6 +3346,32 @@ section, footer { scroll-margin-top: 84px; }
 .kn-dots i { width: 7px; height: 7px; border-radius: 4px; background: #CFC7B0; transition: width .25s, background .25s; }
 .kn-dots i.on { width: 22px; background: #173D2C; }
 .ft-fssai { color: #C9CDBC; letter-spacing: .02em; }
+.ft-ph { color: inherit; text-decoration: none; } .ft-ph:hover strong { text-decoration: underline; }
+.ft-soc { display: flex; gap: 10px; margin: 14px 0 8px; }
+.ft-soc a { width: 44px; height: 44px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; background: rgba(250,249,244,.1); color: #FAF9F4; transition: background .2s; }
+.ft-soc a:hover { background: #B98A56; }
+.ft-soc svg { width: 20px; height: 20px; }
+.ft-ig { color: #E8E2CF; font-weight: 600; text-decoration: none; } .ft-ig:hover { text-decoration: underline; }
+.ct-list { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 12px; }
+.ct-list li { display: flex; gap: 14px; align-items: center; }
+.ct-ic { width: 46px; height: 46px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; background: #E7EFE1; color: #2F6B47; flex: 0 0 auto; }
+.ct-ic svg { width: 21px; height: 21px; }
+.ct-list small { display: block; font-size: 12.5px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #557A46; }
+.ct-list a { font-size: 18px; font-weight: 700; color: #173D2C; text-decoration: none; } .ct-list a:hover { text-decoration: underline; }
+/* added-to-cart toast */
+.atc { position: fixed; z-index: 90; left: 50%; bottom: 22px; transform: translateX(-50%); width: min(560px, calc(100vw - 24px)); display: flex; align-items: center; gap: 14px; padding: 12px 12px 12px 16px; border-radius: 18px; background: #173D2C; color: #FAF9F4; box-shadow: 0 18px 40px -12px rgba(23,61,44,.55); animation: atcIn .28s ease-out; font-family: 'DM Sans', system-ui, sans-serif; }
+@keyframes atcIn { from { opacity: 0; transform: translate(-50%, 14px); } to { opacity: 1; transform: translate(-50%, 0); } }
+.atc-ok { width: 34px; height: 34px; border-radius: 50%; background: #8DB580; color: #173D2C; display: inline-flex; align-items: center; justify-content: center; flex: 0 0 auto; }
+.atc-ok svg { width: 18px; height: 18px; }
+.atc-t { flex: 1 1 auto; min-width: 0; font-size: 14.5px; line-height: 1.35; }
+.atc-t strong { display: block; font-size: 15.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.atc-t span { color: #C9D8C0; }
+.atc-go { flex: 0 0 auto; min-height: 44px; padding: 0 16px; border-radius: 999px; background: #E9C99B; color: #173D2C; font-weight: 700; font-size: 14.5px; text-decoration: none; display: inline-flex; align-items: center; white-space: nowrap; }
+.atc-go:hover { background: #F2D8B0; }
+.atc-x { flex: 0 0 auto; width: 40px; height: 40px; border: 0; border-radius: 50%; background: transparent; color: #C9D8C0; font-size: 22px; line-height: 1; cursor: pointer; }
+.atc-x:hover { background: rgba(250,249,244,.1); color: #fff; }
+@media (max-width: 560px) { .atc { bottom: 12px; gap: 10px; } .atc-ok { display: none; } .atc-go { padding: 0 13px; } }
+@media (prefers-reduced-motion: reduce) { .atc { animation: none; } }
 @media (max-width: 900px) {
   .kn-two, .kn-rev { grid-template-columns: 1fr; }
   .kn-vis { width: min(260px, 70%); margin: 0 auto; }
@@ -4766,7 +4818,7 @@ Send enquiry on WhatsApp
 <h1 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: clamp(38px, 4.2vw, 58px); line-height: 1.05; color: #173D2C; text-wrap: balance">Talk to Organiva</h1>
 <p style="margin: 0; font-size: 18px; color: #474C42; max-width: 28em">Questions about a product, an order or a wholesale requirement? Send us a message.</p>
 <div style="display: flex; flex-direction: column; gap: 10px; font-size: 17px; border-top: 1px solid #DCD5BF; padding-top: 18px; width: 100%">
-<div><strong>WhatsApp:</strong> 455555554555</div>
+<ul class="ct-list"><li><span class="ct-ic"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.2-5.1A8.5 8.5 0 1 1 21 11.5z"/></svg></span><div><small>WhatsApp</small><a href="https://wa.me/919390179253" target="_blank" rel="noopener">+91 93901 79253</a></div></li><li><span class="ct-ic"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><div><small>Call us</small><a href="tel:+919390179253">+91 93901 79253</a></div></li><li><span class="ct-ic"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></span><div><small>Instagram</small><a href="https://www.instagram.com/organiva.official" target="_blank" rel="noopener">@organiva.official</a></div></li></ul>
 <div><strong>Hours:</strong> We reply to messages as soon as we can.</div>
 </div>
 
@@ -4807,14 +4859,15 @@ Send enquiry on WhatsApp
 <div class="ft-brand"><div class="ft-logo"><svg class="logo logo-full" style="height: 46px" viewBox="130 96 1390 336" role="img" aria-label="Organiva"><use href="#og-full"/></svg></div></div>
 <a class="ft-wa" href="#" target="_blank" rel="noopener" data-href="waQuick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 19.5 5.6 16A8 8 0 1 1 8.3 18.6Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9.2 8.6c.2-.5.5-.5.8-.5h.5c.2 0 .4.1.5.4l.6 1.4c.1.3 0 .5-.2.7l-.4.5c.5 1 1.3 1.8 2.3 2.3l.5-.4c.2-.2.5-.3.7-.2l1.4.6c.3.1.4.3.4.5v.5c0 .3-.1.6-.5.8-.6.3-1.6.4-3-.3a8 8 0 0 1-3.4-3.4c-.7-1.4-.6-2.4-.2-2.9Z" fill="currentColor"/></svg><span><small>Questions or bulk orders?</small>Chat on WhatsApp</span></a>
 </div>
+<div data-if="atcOn"><div class="atc" role="status" aria-live="polite"><span class="atc-ok" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span><div class="atc-t"><strong data-t="atcName"></strong><span data-t="atcText"></span></div><a class="atc-go" href="#top" data-click="atcView"><span data-t="atcCta"></span></a><button type="button" class="atc-x" data-click="atcClose" aria-label="Close">&times;</button></div></div>
 <div class="ft-cols">
 <nav class="ft-col" aria-label="Shop"><h4>Shop</h4><div data-for="navCats" data-as="c"><template><a href="#top" data-click="c.go"><span data-t="c.label"></span></a></template></div><a href="#top" data-click="goProducts">All products</a></nav>
 <nav class="ft-col" aria-label="Company"><h4>Company</h4><a href="#top" data-click="goHow">How We Work</a><a href="#top" data-click="goAbout">Our Story</a><a href="#top" data-click="goBulk">Bulk Orders</a><a href="#top" data-click="goFaq">FAQs</a></nav>
 <nav class="ft-col" aria-label="Account"><h4>Account</h4><a href="#top" data-click="goAccount">My account</a><a href="#top" data-click="goCart">Cart</a><div data-if="isAdmin"><a href="#top" data-click="goAdmin">Admin dashboard</a></div><a href="#top" data-click="goContact">Contact us</a></nav>
-<div class="ft-col"><h4>Talk to us</h4><p>WhatsApp<br><strong>455555554555</strong></p><p class="ft-muted">We reply within the day.</p></div>
+<div class="ft-col"><h4>Talk to us</h4><p>WhatsApp / Call<br><a class="ft-ph" href="https://wa.me/919390179253" target="_blank" rel="noopener"><strong>+91 93901 79253</strong></a></p><p class="ft-muted">We reply within the day.</p><div class="ft-soc"><a href="https://wa.me/919390179253" target="_blank" rel="noopener" aria-label="Chat with Organiva on WhatsApp"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.2-5.1A8.5 8.5 0 1 1 21 11.5z"/></svg></a><a href="tel:+919390179253" aria-label="Call Organiva"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></a><a href="https://www.instagram.com/organiva.official" target="_blank" rel="noopener" aria-label="Organiva on Instagram"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a></div><a class="ft-ig" href="https://www.instagram.com/organiva.official" target="_blank" rel="noopener">@organiva.official</a></div>
 </div>
 <div class="ft-bot">
-<span>© 2026 Organiva. All rights reserved.</span><span class="ft-fssai">FSSAI Reg. No. 23626416000327</span><span class="ft-craft">Crafted by <strong>ZetaaCraft</strong></span>
+<span>© 2026 Organiva. All rights reserved.</span><span class="ft-fssai">FSSAI Reg. No. 23626416000327</span><span class="ft-craft">Crafted by <strong>ZetaCraft</strong></span>
 <nav class="ft-legal" aria-label="Policies"><a href="#top" data-click="goLegal0">Privacy</a><a href="#top" data-click="goLegal1">Terms</a><a href="#top" data-click="goLegal2">Shipping</a><a href="#top" data-click="goLegal3">Returns and refunds</a><button data-click="replay">Replay intro</button></nav>
 </div>
 </div>
@@ -5435,7 +5488,9 @@ if (LIVE.on) {
 }
 /* ---------- Organiva: configuration and mock data (edit here) ---------- */
 const CONFIG = {
-  whatsappNumber: '455555554555',
+  whatsappNumber: '919390179253',
+  phoneDisplay: '+91 93901 79253',
+  instagram: 'https://www.instagram.com/organiva.official',
   introSeconds: 9
 };
 const CATALOGUE = (function () {
@@ -5508,7 +5563,7 @@ const app = {
       const s = (window.scrollY || 0) > 30;
       if (s !== !!this.state.scrolled) this.setState({ scrolled: s });
     }, { passive: true });
-    window.addEventListener('hashchange', () => { this.setState(Object.assign({ menu: false, drawer: false }, this.fromHash())); try { window.scrollTo(0, 0); } catch (e) {} this.queueReveal(); try { dash.onPage(); } catch (e) {} });
+    window.addEventListener('hashchange', () => { this.setState(Object.assign({ menu: false, drawer: false, atc: null }, this.fromHash())); try { window.scrollTo(0, 0); } catch (e) {} this.queueReveal(); try { dash.onPage(); } catch (e) {} });
     render();
   },
   hashFor(st) {
@@ -5578,10 +5633,10 @@ const app = {
     const local = this.state.cart || {}, cloud = store.cloudCart || {};
     if (this._adopted) return;
     this._adopted = true;
-    if (!Object.keys(local).length && Object.keys(cloud).length) {
-      const m = {}; Object.keys(cloud).forEach((k) => { const q = Number(cloud[k]); if (q > 0 && /^[A-Za-z0-9_-]{1,80}\|.{0,30}$/.test(k)) m[k] = Math.min(99, q); });
-      this.setCart(m);
-    } else if (Object.keys(local).length) store.saveCart(local);
+    // items from this device and items saved to the account are combined, so nothing added earlier goes missing
+    const m = Object.assign({}, local);
+    Object.keys(cloud).forEach((k) => { const q = Number(cloud[k]); if (q > 0 && /^[A-Za-z0-9_-]{1,80}\|.{0,30}$/.test(k)) m[k] = Math.min(99, Math.max(m[k] || 0, q)); });
+    if (Object.keys(m).length) this.setCart(m);
   },
   prefill() {
     const p = store.profile || {}, f = Object.assign({}, this.state.form || {});
@@ -5645,8 +5700,15 @@ const app = {
     if (!p) return;
     const cart = Object.assign({}, st.cart || {});
     Object.keys(sel).forEach((size) => { if (sel[size] > 0) { const k = p.id + '|' + size; cart[k] = Math.min(99, (cart[k] || 0) + sel[size]); } });
-    this.setCart(cart, { sel: {}, placed: '', orderErr: '', pdAdded: !go, drawer: !go });
+    const added = Object.keys(sel).filter((size) => sel[size] > 0);
+    this.setCart(cart, Object.assign({ sel: {}, placed: '', orderErr: '', pdAdded: !go, drawer: false }, go ? {} : this.atc(p.name, added.join(', '))));
     if (go) this.go('checkout');
+  },
+  // a short "Added to cart" message: the shopper keeps browsing, the cart keeps every item
+  atc(name, size) {
+    clearTimeout(this._atcT);
+    this._atcT = setTimeout(() => { if (this.state.atc) this.setState({ atc: null }); }, 5000);
+    return { atc: { name: name, size: size || '', at: Date.now() } };
   },
   cartLines() {
     const cart = this.state.cart || {}, byId = {};
@@ -5692,9 +5754,9 @@ const app = {
         vs: [0, 1, 2, 3].map((i) => p.variants[i] ? { on: true, size: p.variants[i].size, price: p.variants[i].price != null ? INR(p.variants[i].price) : 'Soon' } : { on: false, size: '', price: '' }),
         inCart: !!cartIds[p.id],
         hasSections: p.sections.length > 0,
-        add: () => this.changeCart(p.id + '|' + (p.sizes[0] || ''), 1, { drawer: true }),
+        add: () => this.changeCart(p.id + '|' + (p.sizes[0] || ''), 1, this.atc(p.name, p.sizes[0])),
         view: nav('product', { pid: p.id, sel: {}, pdAdded: false, img: 0 }),
-        addCart: () => { const v = p.variants.find((x) => x.price != null) || p.variants[0]; if (!v) return; const cart = Object.assign({}, this.state.cart || {}); const k = p.id + '|' + v.size; cart[k] = Math.min(99, (cart[k] || 0) + 1); this.setCart(cart, { drawer: true }); },
+        addCart: () => { const v = p.variants.find((x) => x.price != null) || p.variants[0]; if (!v) return; const cart = Object.assign({}, this.state.cart || {}); const k = p.id + '|' + v.size; cart[k] = Math.min(99, (cart[k] || 0) + 1); this.setCart(cart, this.atc(p.name, v.size)); },
         goCat: nav('products', { filter: p.cat }),
         bulk: nav('bulk', { form: Object.assign({}, form, { category: info.long, products: p.name }), sent: false })
       });
@@ -5826,6 +5888,12 @@ const app = {
 
       cartItems: cartItems,
       cartCount: cartCount,
+      atcOn: !!st.atc && st.page !== 'cart' && st.page !== 'checkout',
+      atcName: st.atc ? 'Added: ' + st.atc.name : '',
+      atcText: st.atc ? (st.atc.size ? st.atc.size + ' · ' : '') + (cartCount === 1 ? '1 item in your cart' : cartCount + ' items in your cart') : '',
+      atcCta: 'View cart (' + cartCount + ')',
+      atcView: () => { clearTimeout(this._atcT); this.go('cart'); this.setState({ atc: null }); },
+      atcClose: () => { clearTimeout(this._atcT); this.setState({ atc: null }); },
       cartCountLabel: cartCount === 1 ? '1 item' : cartCount + ' items',
       cartEmpty: cartCount === 0,
       hasCart: cartCount > 0,
