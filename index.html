@@ -3883,7 +3883,7 @@ window.ORGANIVA_LIVE = {
   supabaseKey: 'sb_publishable__8DS4KsuR8-MoQkX8KCJbg_ZsfOu8Bh',
   emailCode: false,
   payments: true,
-  cashOnDelivery: true
+  cashOnDelivery: false
 };
 </script>
 <div id="splash" role="img" aria-label="Organiva intro: rain falls on soil, seedlings rise, and the Organiva name appears">
@@ -5676,7 +5676,7 @@ const app = {
       items: items.map((it) => ({ id: it.id, name: it.name, size: it.size, qty: it.qty, price: typeof it.price === 'number' ? it.price : null })),
       total: priced ? items.reduce((n, it) => n + it.price * it.qty, 0) : null,
       contact: { name: v('co_name'), phone: v('co_phone'), email: v('co_email'), address: v('co_address'), pin: v('co_pin') },
-      pay: store.payOn() && (this.state.pay || 'online') === 'online' ? 'online' : 'cod'
+      pay: store.payOn() && (!store.codOn() || (this.state.pay || 'online') === 'online') ? 'online' : 'cod'
     };
     this.setState({ placing: true, orderErr: '' });
     if (store.liveOn()) {
@@ -5910,10 +5910,10 @@ const app = {
       coName: form.co_name || '', coPhone: form.co_phone || '', coEmail: form.co_email || '', coAddress: form.co_address || '', coPin: form.co_pin || '',
       canOrder: store.signedIn() && cartCount > 0 && !st.placed, needSignIn: !store.signedIn(), liveGuest: false, placedTotalTxt: typeof st.placedTotal === 'number' ? INR(st.placedTotal) : '', hasPlacedTotal: typeof st.placedTotal === 'number', signedIn: store.signedIn(), signedName: store.name,
       signOut: () => store.signOut(),
-      placeOrder: () => { if (!st.placing) this.placeOrder(); }, placeLabel: st.placing ? 'Placing your order…' : (store.payOn() && (st.pay || 'online') === 'online' ? 'Place order and pay' : (store.liveOn() ? 'Place order' : 'Place order request')),
+      placeOrder: () => { if (!st.placing) this.placeOrder(); }, placeLabel: st.placing ? 'Placing your order…' : (store.payOn() && (!store.codOn() || (st.pay || 'online') === 'online') ? 'Place order and pay' : (store.liveOn() ? 'Place order' : 'Place order request')),
       payOn: store.payOn(), payOff: !store.payOn(), codOn: store.payOn() && store.codOn(),
-      payOnlineCls: (st.pay || 'online') === 'online' ? 'is-on' : '', payCodCls: st.pay === 'cod' ? 'is-on' : '',
-      payOnlineAria: 'Pay online now' + ((st.pay || 'online') === 'online' ? ', selected' : ''), payCodAria: 'Pay on delivery' + (st.pay === 'cod' ? ', selected' : ''),
+      payOnlineCls: (!store.codOn() || (st.pay || 'online') === 'online') ? 'is-on' : '', payCodCls: st.pay === 'cod' ? 'is-on' : '',
+      payOnlineAria: 'Pay online now' + ((!store.codOn() || (st.pay || 'online') === 'online') ? ', selected' : ''), payCodAria: 'Pay on delivery' + (st.pay === 'cod' ? ', selected' : ''),
       payOnline: () => this.setState({ pay: 'online' }), payCod: () => this.setState({ pay: 'cod' }),
       placedCod: !!st.placed && st.placedPay !== 'online', placedPaying: !!st.placed && st.payResult === 'paying',
       placedPaid: !!st.placed && st.payResult === 'paid', placedUnpaid: !!st.placed && st.placedPay === 'online' && (st.payResult === 'dismissed' || st.payResult === 'failed'),
